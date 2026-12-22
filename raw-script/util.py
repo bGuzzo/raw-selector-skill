@@ -15,8 +15,8 @@ import rawpy
 from PIL import Image, ImageOps
 
 OUTPUT_DIRS: tuple[str, ...] = ("preview", "selected", "discarded")
-MAX_EDGE: int = 768
-JPEG_QUALITY: int = 72
+MAX_EDGE: int = 1024
+JPEG_QUALITY: int = 90
 
 
 def make_preview(source: Path, preview_dir: Path) -> None:

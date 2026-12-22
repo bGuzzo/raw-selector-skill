@@ -10,7 +10,7 @@ from tqdm import tqdm
 from util import find_raws, make_preview, remove_preview
 
 LOGGER: logging.Logger = logging.getLogger("raw-preview")
-MAX_WORKERS: int = (os.cpu_count() or 8) * 2
+MAX_WORKERS: int = (os.cpu_count() or 8) * 6
 
 
 def main() -> None:
